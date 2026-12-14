@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 296" width="1080" height="296">
+<title>Javier Monge • Full-stack developer</title>
+<defs>
+ <radialGradient id="sky" cx="78%" cy="72%" r="66%">
+  <stop stop-color="#f16d87"/><stop offset=".34" stop-color="#632e89"/><stop offset=".7" stop-color="#241b50"/><stop offset="1" stop-color="#0c1028"/>
+ </radialGradient>
+ <linearGradient id="sun" x2="0" y2="1">
+  <stop stop-color="#fff5ad"/><stop offset=".42" stop-color="#ffac62"/><stop offset="1" stop-color="#ff378c"/>
+ </linearGradient>
+ <pattern id="stars" width="247" height="123" patternUnits="userSpaceOnUse">
+  <path stroke="#e1dbff" stroke-width="2" d="M23 32h2m72 44h2m87-62h2m-37 85h2"/>
+  <path stroke="#aba0ef" d="M53 14h2m76 27h2m80 27h2M1 93h1m45 16h2m30-61h1"/>
+ </pattern>
+ <clipPath id="bands">
+  <path d="M700 30h260v91H700zM700 124h260v13H700zM700 141h260v11H700zM700 157h260v9H700zM700 173h260v7H700zM700 188h260v5H700z"/>
+ </clipPath>
+ <linearGradient id="fade"><stop stop-color="#0c1028"/><stop offset=".41" stop-color="#0c1028" stop-opacity="1"/><stop offset=".67" stop-color="#0c1028" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1080" height="296" fill="url(#sky)"/>
+<rect width="1080" height="210" fill="url(#stars)"/>
+<circle cx="838" cy="146" r="99" fill="url(#sun)" clip-path="url(#bands)"/>
+<path fill="#47256a" d="M500 228l146-111 48 38 18-9 94 58 68-22 60-50 19 9 61-52 66 55v152H500z"/>
+<path fill="#221947" stroke="#b970fd" stroke-width="2" d="M420 215l147-65 23 4 48-27 50 54 24-8 85 40h84l80-55 22 8 60-55 40 30v160H420z"/>
+<path fill="#100f2c" d="M480 212l140-38 35 20 20-6 74 25h160l81-35 16 3 74-38v153H480z"/>
+<path stroke="#9955df" opacity=".77" fill="none" d="M430 213h650M430 219h650M430 228h650M430 241h650M430 260h650M430 287h650M747 213L409 296M770 213L535 296M793 213L642 296M816 213L742 296M839 213v83M862 213l74 83M885 213l151 83M908 213l235 83M931 213l338 83"/>
+<path stroke="#ff8dcc" stroke-width="2" d="M748 213h161"/>
+<rect width="1080" height="296" fill="url(#fade)"/>
+<g fill="#62f7de" font-family="monospace" font-size="23">
+ <text x="56" y="78">&gt;_ @javier-wq</text>
+ <text x="56" y="229" font-size="31">Full-stack developer</text>
+</g>
+<text x="50" y="169" fill="#fff9ef" font-family="Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-3">Javier Monge</text>
+</svg>
