@@ -41,8 +41,6 @@ An Express API that validates new diary entries and leaves sensitive fields out 
   <img src="assets/contributions.svg" alt="Animated snake tracing my GitHub contribution calendar">
 </picture>
 
-[View my contribution history](https://github.com/javier-wq#contributions)
-
 ## 🏆 GitHub achievements
 
 <p align="center">
