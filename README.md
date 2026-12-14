@@ -1,6 +1,6 @@
-![Javier Monge — Full-stack developer](assets/horizon.svg)
+![Javier Monge — Full-stack Developer and Cybersecurity Analyst](assets/horizon.svg)
 
-I build web and mobile apps with **TypeScript, React and Node.js**. I like working on the details that make an app useful beyond the first visit, from scheduling a study session to keeping a game playable offline.
+I'm **Javier Monge**, a full-stack developer and cybersecurity analyst. I love technology and I'm always learning something new. I build web and mobile apps with TypeScript, React and Node.js, and I'm curious about how software can be made more secure at every layer.
 
 ## ⚡ Selected projects
 
@@ -31,6 +31,17 @@ An Express API that validates new diary entries and leaves sensitive fields out 
 | Databases | PostgreSQL, Prisma, MongoDB, Mongoose |
 | Testing | Vitest, Testing Library, Supertest |
 | Workflow | Linux, Git, GitHub, Docker, Vite |
+
+## 📊 GitHub activity
+
+![Public GitHub repository, star and fork counts](assets/github-stats.svg)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+  <img src="assets/contributions.svg" alt="Animated snake tracing my GitHub contribution calendar">
+</picture>
+
+[View my contribution history](https://github.com/javier-wq#contributions)
 
 ## 🏆 GitHub achievements
 

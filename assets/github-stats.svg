@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="146" viewBox="0 0 1080 146">
+<title>Public repositories: 12, Stars received: 2, Forks received: 0</title>
+<rect width="1080" height="146" rx="14" fill="#161433"/>
+<path d="M358 33v80m350-80v80" stroke="#605289"/>
+<g font-family="system-ui, sans-serif" font-weight="600">
+  <text x="36" y="71" fill="#65f7dc" font-size="42">12</text>
+  <text x="36" y="110" fill="#f2eafe" font-size="26">Public repositories</text>
+  <text x="386" y="71" fill="#65f7dc" font-size="42">2</text>
+  <text x="386" y="110" fill="#f2eafe" font-size="26">Stars received</text>
+  <text x="736" y="71" fill="#65f7dc" font-size="42">0</text>
+  <text x="736" y="110" fill="#f2eafe" font-size="26">Forks received</text>
+</g>
+</svg>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 296" width="1080" height="296">
-<title>Javier Monge • Full-stack developer</title>
+<title>Javier Monge • Full-stack Developer and Cybersecurity Analyst</title>
 <defs>
  <radialGradient id="sky" cx="78%" cy="72%" r="66%">
   <stop stop-color="#f16d87"/><stop offset=".34" stop-color="#632e89"/><stop offset=".7" stop-color="#241b50"/><stop offset="1" stop-color="#0c1028"/>
@@ -27,7 +27,8 @@
 <rect width="1080" height="296" fill="url(#fade)"/>
 <g fill="#62f7de" font-family="monospace" font-size="23">
  <text x="56" y="78">&gt;_ @javier-wq</text>
- <text x="56" y="229" font-size="31">Full-stack developer</text>
+ <text x="56" y="219" font-size="29">Full-stack Developer</text>
+ <text x="56" y="254" font-size="29">Cybersecurity Analyst</text>
 </g>
 <text x="50" y="169" fill="#fff9ef" font-family="Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-3">Javier Monge</text>
 </svg>
